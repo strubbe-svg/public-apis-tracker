@@ -1,262 +1,266 @@
-# Public APIs Sync — Sun Nov 22 2026
+# Public APIs Sync — Sun Nov 29 2026
 
 ## Summary
 | Metric | Count |
 |--------|-------|
-| Previous total | 2431 |
-| Current total  | 2519 |
-| ✅ Added        | 89 |
+| Previous total | 2519 |
+| Current total  | 2612 |
+| ✅ Added        | 93 |
 | ❌ Removed      | 1 |
 | 🔄 Category changed | 0 |
 
 ## ✅ New APIs
 
 ### APIs Covered Under APILayer Suite!
-- **[aamio](https://aamio.at/)** _(APIs Covered Under APILayer Suite!)_ — Ephemeral rendezvous for agents: expiring threads, receipts and an open board
-  Auth: `No` · CORS: [Glama](https://glama.ai/mcp/connectors/at.aamio/aamio) · ⚠️ HTTP
-- **[Bewary](https://bewary.app/mcp)** _(APIs Covered Under APILayer Suite!)_ — Scam checks for links, domains, phone numbers, emails, wallets and IBANs before an agent acts
-  Auth: ``OAuth`` · CORS: [Glama](https://glama.ai/mcp/connectors/app.bewary/bewary) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=app.bewary) · ⚠️ HTTP
-- **[Dispola](https://dispola.ca/en)** _(APIs Covered Under APILayer Suite!)_ — Same-day appointment openings at Quebec salons and clinics: hair, nails, massage, physio
-  Auth: `No` · CORS: [Glama](https://glama.ai/mcp/connectors/ca.dispola/places) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=ca.dispola) · ⚠️ HTTP
-- **[FMCSA Carrier Intelligence](https://kmcto.github.io/fmcsa-carrier-intelligence/)** _(APIs Covered Under APILayer Suite!)_ — FMCSA carrier authority, insurance and identity data; free MC lookup, paid per-call records
-  Auth: `No` · CORS: [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.KMCTO/fmcsa-carrier-intelligence) · ⚠️ HTTP
-- **[Inbox eSIM](https://inboxesim.com/llms.txt)** _(APIs Covered Under APILayer Suite!)_ — Find and buy travel data eSIMs for 195 countries, compare eSIM prices across brands, check a phone
-  Auth: `No` · CORS: [Glama](https://glama.ai/mcp/connectors/com.inboxesim/esim) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.inboxesim/esim) · ⚠️ HTTP
-- **[Ironflow](https://github.com/ironflowsh/mcp)** _(APIs Covered Under APILayer Suite!)_ — Hyperliquid trades, liquidations, funding and wallet data, SQL and liquidation alerts
-  Auth: `No` · CORS: [Glama](https://glama.ai/mcp/servers/ironflowsh/mcp) · ⚠️ HTTP
-- **[Loupe](https://loupe.legal/support#assistants)** _(APIs Covered Under APILayer Suite!)_ — US legal citations checked: existence, the case named, pin cites; free lookup, filings by sign-in
-  Auth: `No` · CORS: [Anthropic](https://claude.ai/directory/connectors/loupe) · [Glama](https://glama.ai/mcp/connectors/legal.loupe/citation-lookup) · ⚠️ HTTP
-- **[Octocrawl](https://octocrawl.dev/docs/connect-mcp/)** _(APIs Covered Under APILayer Suite!)_ — Web pages as Markdown or JSON with an Evidence Record; a blocked or empty page returns a reason
-  Auth: `No` · CORS: [Glama](https://glama.ai/mcp/servers/77777R7/Octocrawl) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.77777R7/octocrawl) · ⚠️ HTTP
-- **[Scrape.ly](https://scrape.ly/docs/mcp)** _(APIs Covered Under APILayer Suite!)_ — Search 500+ ready-made web scrapers, run them in the cloud and read structured results from datasets
-  Auth: ``OAuth`` · CORS: [Glama](https://glama.ai/mcp/connectors/ly.scrape/scrapely-mcp-server) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=ly.scrape/scrapely-mcp-server) · ⚠️ HTTP
-- **[Sofya](https://github.com/sofya-co/sofya-mcp)** _(APIs Covered Under APILayer Suite!)_ — Web search with its own index, pages as Markdown, AI extraction and cited research reports
-  Auth: ``apiKey`` · CORS: [Anthropic](https://claude.ai/directory/connectors/sofya) · [Glama](https://glama.ai/mcp/connectors/co.sofya/sofya) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=co.sofya/sofya) · ⚠️ HTTP
-- **[VesselAPI MCP](https://github.com/vessel-api/vesselapi-mcp)** _(APIs Covered Under APILayer Suite!)_ — Vessel search, positions, ETAs, port events and EU MRV emissions as 19 tools for AI agents
-  Auth: ``apiKey`` · CORS: [Glama](https://glama.ai/mcp/servers/vessel-api/vesselapi-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.vessel-api/vesselapi-mcp) · ⚠️ HTTP
+- **[12happy](https://github.com/12happyhq/12happy-mcp)** _(APIs Covered Under APILayer Suite!)_ — Create uptime monitors and read incidents, uptime and response times from an AI client
+  Auth: ``apiKey`` · CORS: [Glama](https://glama.ai/mcp/servers/12happyhq/12happy-mcp) · ⚠️ HTTP
+- **[Cambio Uruguay](https://github.com/eduair94/cambio-uruguay/tree/main/mcp)** _(APIs Covered Under APILayer Suite!)_ — Uruguayan exchange rates, rental listings, used cars and product prices; 29 read-only tools
+  Auth: `No` · CORS: [Glama](https://glama.ai/mcp/servers/eduair94/cambio-uruguay) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.eduair94/cambio-uruguay) · ⚠️ HTTP
+- **[CityOn](https://cityon.pl/asystent-ai)** _(APIs Covered Under APILayer Suite!)_ — Polish real estate listings, apartment prices and 950k local businesses with opening hours
+  Auth: `No` · CORS: [Glama](https://glama.ai/mcp/connectors/pl.cityon/mcp) · ⚠️ HTTP
+- **[Disban](https://disban.io/docs#mcp)** _(APIs Covered Under APILayer Suite!)_ — Check if a signup email is disposable, free, an alias, testing, parked or unknown
+  Auth: ``apiKey`` · CORS: [Glama](https://glama.ai/mcp/connectors/io.disban/disban) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.disban) · ⚠️ HTTP
+- **[EU ETF Check](https://api.ucitsfinder.com/#mcp)** _(APIs Covered Under APILayer Suite!)_ — EU retail eligibility (PRIIPs) of tickers and UCITS alternatives to US ETFs
+  Auth: `No` · CORS: [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.ucitsfinder/ucits-finder) · [Glama](https://glama.ai/mcp/connectors/com.ucitsfinder/ucits-finder) · ⚠️ HTTP
+- **[Geo Govoy](https://geo.govoy.es)** _(APIs Covered Under APILayer Suite!)_ — Spanish address geocoding, departure-time travel matrices, DGT traffic and AEMET weather on routes
+  Auth: ``apiKey`` · CORS: [Cursor](https://cursor.directory/plugins/geo-govoy) · [Glama](https://glama.ai/mcp/connectors/es.govoy.geo/geo-govoy) · ⚠️ HTTP
+- **[Green Screen Memes](https://api.greenscreenmemes.app/mcp)** _(APIs Covered Under APILayer Suite!)_ — Search 2,600+ green screen meme video clips by reaction, see trending memes, get ffmpeg recipes
+  Auth: ``OAuth`` · CORS: [Glama](https://glama.ai/mcp/connectors/app.greenscreenmemes.api/green-screen-memes) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=app.greenscreenmemes.api/green-screen-memes) · ⚠️ HTTP
+- **[InferIndex MCP](https://inferindex.dev/en/mcp)** _(APIs Covered Under APILayer Suite!)_ — LLM API prices by provider: cheapest offer, comparison, history and cost estimates
+  Auth: `No` · CORS: [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=inferindex) · ⚠️ HTTP
+- **[Moedux](https://github.com/jhonnysabino/moedux-agent-tools)** _(APIs Covered Under APILayer Suite!)_ — Brazilian personal finance: salary end date (Mar Vermelho), net pay, severance, FGTS
+  Auth: `No` · CORS: [Glama](https://glama.ai/mcp/connectors/io.github.jhonnysabino/moedux) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.jhonnysabino/moedux) · ⚠️ HTTP
+- **[Qelka](https://qelka.com/mcp)** _(APIs Covered Under APILayer Suite!)_ — Phone, email and IP validation plus IBAN, VAT, VIN, LEI and sanctions checks for agents
+  Auth: ``apiKey`` · CORS: [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.qelka) · ⚠️ HTTP
+- **[Suumer](https://github.com/suumer-app/suumer-events)** _(APIs Covered Under APILayer Suite!)_ — Local US events by town, date and kind, each checked at its source
+  Auth: `No` · CORS: [Glama](https://glama.ai/mcp/connectors/com.suumer/events) · ⚠️ HTTP
+- **[Unique.domains](https://github.com/UniqueDomains/mcp-server)** _(APIs Covered Under APILayer Suite!)_ — Find the strongest domain names you can still buy and analyse any one in depth with an AI assistant
+  Auth: `No` · CORS: [Glama](https://glama.ai/mcp/connectors/domains.unique/mcp-server) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=domains.unique/mcp-server) · ⚠️ HTTP
+- **[Waitlyze](https://waitlyze.com/docs/mcp)** _(APIs Covered Under APILayer Suite!)_ — Open-source waitlist platform: launch pages, referral fraud checks, analytics and broadcasts
+  Auth: ``OAuth`` · CORS: [Glama](https://glama.ai/mcp/connectors/com.waitlyze/waitlyze) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=waitlyze) · ⚠️ HTTP
 
-### Anime
-- **[FillerLists](https://fillerlists.com/data)** _(Anime)_ — Filler, mixed and canon labels for every episode of 13 long anime (JSON and CSV)
+### Art & Design
+- **[ColorID](https://colorid.org/api/)** _(Art & Design)_ — Closest paint colors to any hex across 35 brands and RAL, plus search by color name or code
   Auth: `No` · CORS: Yes · 🔒 HTTPS
-
-### Anti-Malware
-- **[Bewary](https://bewary.app/docs)** _(Anti-Malware)_ — Scam checks for links, domains, phone numbers, emails, crypto wallets and IBANs
-  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
-
-### Authentication & Authorization
-- **[Frontegg](https://developers.frontegg.com/ciam/api/overview)** _(Authentication & Authorization)_ — Customer identity for B2B SaaS: authentication, SSO, SCIM, MFA, RBAC and multi-tenancy
-  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
-- **[SignOps](https://signops.dev/docs/)** _(Authentication & Authorization)_ — Push notifications, login approval, passkeys, authenticator codes and email OTP on one API key
-  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
-
-### Blockchain
-- **[Verifyum](https://verifyum.com/agents)** _(Blockchain)_ — File timestamp proofs anchored on Solana from a locally computed commitment, no file upload
-  Auth: `No` · CORS: No · 🔒 HTTPS
+- **[DummyImg](https://www.dummyimg.in/)** _(Art & Design)_ — Generate placeholder images of any size with custom text, colors, fonts and formats
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[Logoapi Favicons](https://logoapi.sh/favicon)** _(Art & Design)_ — Favicon for any website by domain: curated SVG, else the site's own favicon, else a name tile
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
 
 ### Books
-- **[Greek Mythology](https://acenes-of-sparta.pages.dev/api/)** _(Books)_ — Greek gods, monsters, heroes, places and Spartan customs, with ancient source citations
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[Readark](https://readark.app/developers/)** _(Books)_ — Dark romance books with spice and darkness ratings, subgenres, tropes and authors
+- **[OpenQuran](https://openquran.app/en/developers)** _(Books)_ — Free AI search that returns Quran surah and verse references from a plain-language query
+  Auth: `No` · CORS: No · 🔒 HTTPS
+- **[Sovereign Logos](https://sovereignlogos.com/developers)** _(Books)_ — Septuagint, KJV with Apocrypha, Geneva and WEB Bible text with citation links
   Auth: `No` · CORS: Yes · 🔒 HTTPS
 
 ### Business
-- **[LeadMerlin](https://leadmerlin.com/docs/)** _(Business)_ — Local business leads from Google Maps with owner names, checked emails and website tech stack
+- **[CEA Digital](https://ceadigital.io/tools)** _(Business)_ — Real estate LLC skip trace, video hook transcripts, eBay sold comps and building permits
   Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
-- **[RegBase Japan Company Verification](https://regbase.local-connect-design.trade)** _(Business)_ — Signed evidence records for Japanese companies by corporate number, with Ed25519 verification
-  Auth: `No` · CORS: Unknown · 🔒 HTTPS
+- **[Hailtrades](https://hailtrades.com/for-agents)** _(Business)_ — Emergency plumbers and electricians in Toronto/GTA: hours, call-out fees, licences
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[Vibe Manufacturing](https://vibe-manufacturing.com/agents)** _(Business)_ — Manufacturer directory with supplier matching, cost estimates and prototype sourcing plans
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
 
 ### Calendar
-- **[Kalenderblick](https://kalenderblick.de/api/)** _(Calendar)_ — Public holidays and school holidays for Germany, Austria and Switzerland as static JSON
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[SalahTable](https://salahtable.com/prayer-times-api)** _(Calendar)_ — Islamic prayer times for 400+ cities, by day or month, with six calculation methods
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[TradingCalendars](https://tradingcalendars.com/documentation)** _(Calendar)_ — Market holidays and business days for FX, banks, payment systems and exchanges, with early closes
-  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
+- **[EventCompletion](https://eventcompletion.com/agents)** _(Calendar)_ — Source-verified dates for sports events, festivals and French school holidays
+  Auth: `No` · CORS: No · 🔒 HTTPS
 
 ### Cryptocurrency
-- **[Cosmos Pay](https://dev.cosmospay.lat/docs/api/)** _(Cryptocurrency)_ — Stablecoin payment links, checkout and swaps on Stellar, Solana and Monad
-  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
-- **[CryptoDataAPI](https://cryptodataapi.com/api/docs)** _(Cryptocurrency)_ — Prices, derivatives, funding, liquidations, Hyperliquid, ETF flows, volatility index and regimes
-  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
-- **[Gasrent](https://gasrent.click/api.html)** _(Cryptocurrency)_ — TRON energy and bandwidth rental aggregator with public price and health endpoints
+- **[BaniPool](https://banipool.com/docs/api)** _(Cryptocurrency)_ — Multichain DEX liquidity pools (Uniswap, Aerodrome, Orca, Raydium) with TVL, volume and fee APR
+  Auth: `No` · CORS: No · 🔒 HTTPS
+- **[CoinStats](https://coinstats.app/api-docs)** _(Cryptocurrency)_ — Crypto prices, market data, wallet balances and news
   Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
-- **[Nansen](https://docs.nansen.ai/api/overview)** _(Cryptocurrency)_ — Labeled wallets, Smart Money flows, token holders and flows, wallet PnL, perps and Polymarket data
-  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
-- **[Swiftedge](https://swiftedge.uk/developers)** _(Cryptocurrency)_ — Live order book walls, resting liquidity, funding, open interest and large trades for 9 markets
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[The River](https://app.theriver.markets/docs?s=public-apis)** _(Cryptocurrency)_ — Tokenized US stock prices across issuers on Base and Robinhood Chain, plus unsigned trade builds
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-
-### Currency Exchange
-- **[Quotelinks Exchange Rates](https://www.quotelinks.com/api/exchange-rates/)** _(Currency Exchange)_ — ECB daily euro reference rates for 30 currencies since 1999, with conversion; Frankfurter v1 format
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[VeriApi](https://veriapi.pro/dokumantasyon)** _(Currency Exchange)_ — Turkish exchange rates, gold prices, prayer times, earthquakes and holidays
+- **[SODAX](https://docs.sodax.com/developers/http-api)** _(Cryptocurrency)_ — Cross-network swap quotes and intents across 20+ networks, plus token, price and intent data
   Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
 
 ### Data Validation
-- **[EU VAT Format Check](https://rapidapi.com/sorobandataworks/eu-vat-number-format-checksum-checker)** _(Data Validation)_ — EU VAT format and check-digit checker for 11 countries (format only, not a registration check)
-  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
+- **[CheckVAT](https://checkvatnumber.co.uk/vat-api)** _(Data Validation)_ — UK and EU VAT number checks: live EU VIES lookups and UK format and check digit validation
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[Qelka](https://qelka.com/docs)** _(Data Validation)_ — Validate phones, verify emails, analyze IPs, check IBAN, VAT, VIN and LEI; free tier
+  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
 
 ### Development
-- **[The Networkery](https://thenetworkery.com/api)** _(Development)_ — DNS, email authentication, TLS, BGP/RPKI, WHOIS and subnet checks with plain-English findings
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[AI SENSE](https://aisense.no/free-public-apis)** _(Development)_ — Utility endpoints: time, hashing, encoding, QR, JSON, images, webhooks, temporary storage
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[Dahono Free Proxy](https://router.dahono.com/proxy/free)** _(Development)_ — Live-tested HTTP/HTTPS/SOCKS4/SOCKS5 proxies with country, protocol, latency and uptime filters
-  Auth: `No` · CORS: No · 🔒 HTTPS
-- **[Keirolabs](https://docs.keirolabs.cloud)** _(Development)_ — Web search, Google results, page extraction to Markdown and cited answers for AI agents
+- **[12happy](https://be.12hpy.com/docs/api)** _(Development)_ — Create uptime monitors and read incidents, uptime and response times; the free plan includes a key
   Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
-- **[Octocrawl](https://octocrawl.dev/docs/reference/)** _(Development)_ — Web pages as Markdown or JSON with an Evidence Record: final URL, HTTP status, robots.txt, hashes
+- **[DuckDuckGo](https://api.duckduckgo.com/)** _(Development)_ — Instant answers, abstracts and definitions
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[EnrichedNow](https://docs.enrichednow.com)** _(Development)_ — Structured JSON records from 450+ ready-made scrapers across 200+ sites
+  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
+- **[FreeQrly](https://freeqrly.com/developers/)** _(Development)_ — Generate static QR codes (URL, WiFi, vCard, text, geo) as SVG or PNG. Free, no API key
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[Hundredth Run GPU Prices](https://hundredthrun-compute-desk.pages.dev/open-data)** _(Development)_ — GPU rental prices from 25 cloud providers with source URLs, as static JSON and CSV, CC BY 4.0
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[Tool Chest Co](https://toolchestco.com/#api)** _(Development)_ — Free JSON utilities: random numbers, dice, coin, passwords, unscramble, shuffle
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[TradingAIHub](https://tradingaihub.com/developers/)** _(Development)_ — Directory of finance and trading AI tools (MCP servers, agent skills, APIs), re-checked weekly
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[Unique.domains](https://unique.domains/api)** _(Development)_ — Analyse any domain name in depth and search 34 million one-word names for the right one to buy
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[UrlChart](https://urlchart.com)** _(Development)_ — Chart images from a URL, compatible with Google Image Charts; free tier without a key
   Auth: `No` · CORS: No · 🔒 HTTPS
-- **[QR Kept](https://qrkept.com/free-qr-code-api)** _(Development)_ — Free QR code API: one GET request returns an SVG, no key or account
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[QRdx](https://qrdx.dev/docs/developers/image-api)** _(Development)_ — Styled QR codes as SVG, PNG or EPS from a URL, with gradients, frames and logos
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[SuprSend](https://docs.suprsend.com/reference/overview)** _(Development)_ — Multi-channel notifications: workflows, templates and preferences for email, SMS, push and in-app
-  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
-- **[What Is My IP by RahaKit](https://rahakit.com/what-is-my-ip/)** _(Development)_ — Free IP lookup API returning IPv4/IPv6, geolocation, ASN and network details as JSON
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
 
 ### Documents & Productivity
-- **[emissaoja](https://emissaoja.com.br/docs/)** _(Documents & Productivity)_ — Issue Brazilian NFS-e service invoices via Emissor Nacional, no digital certificate; free sandbox
+- **[EditPDF Tools](https://editpdf.tools/compress-pdf-api)** _(Documents & Productivity)_ — Compress PDF files over HTTPS with 3 quality levels. Free tier: 30 files/month, up to 10 MB
   Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
-- **[KaijuConverter](https://kaijuconverter.com/api-docs)** _(Documents & Productivity)_ — Convert 201+ file formats, OCR, PDF/A & exact KB compression
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[makesPDF](https://makespdf.com/docs/api)** _(Documents & Productivity)_ — Render Markdown or data-filled templates to accessible PDF/UA-1 and PDF/A-2A PDFs; free tier
+  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
+- **[PagedPDF](https://pagedpdf.com/docs/)** _(Documents & Productivity)_ — Convert HTML to PDF in current Chrome, with repeating table headers and page numbers
+  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
+- **[TexToolsAI](https://texttoolsai.org)** _(Documents & Productivity)_ — Convert Markdown to sanitized HTML
+  Auth: ``apiKey`` · CORS: Unknown · 🔒 HTTPS
 
 ### Email
-- **[MailTester Ninja](https://mailtester.ninja/api/)** _(Email)_ — Verify email addresses live with the mail server, catch-all and disposable detection, free tier
-  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
-
-### Entertainment
-- **[Green Screen Memes](https://api.greenscreenmemes.app/docs)** _(Entertainment)_ — Search 2,000+ green screen meme video clips, most with sound, new clips daily
+- **[AgentiSend](https://agentisend.com/docs)** _(Email)_ — Transactional email API for apps, with per-key send budgets and a kill switch for AI agents
   Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
-- **[memeidea](https://memeidea.com/api/)** _(Entertainment)_ — Meme trend scoreboards: lifecycle stage, momentum, trending and new templates
+- **[MailMint](https://mailmint.app.mintapis.com/docs)** _(Email)_ — Parse inbound emails into JSON fields you define, each with a confidence score and evidence
+  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
+- **[MyTempMail](https://mytempmail.cc/developers/)** _(Email)_ — Disposable receive-only inboxes for testing signup and verification emails
+  Auth: `No` · CORS: No · 🔒 HTTPS
+- **[Sendfinery](https://sendfinery.com/docs)** _(Email)_ — Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and analyze email headers
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+
+### Environment
+- **[Rebase Grid](https://grid.rebase.energy/docs/v1)** _(Environment)_ — European electricity prices, load, generation, forecasts and cross-border flows
   Auth: `No` · CORS: Yes · 🔒 HTTPS
 
 ### Events
-- **[Lineup Atlas](https://lineupatlas.com/en/data-partners)** _(Events)_ — Club nights, festivals and artist tour dates worldwide
-  Auth: `No` · CORS: No · 🔒 HTTPS
+- **[Suumer](https://suumer.com/api)** _(Events)_ — Local US events by town and date (trivia, live music, karaoke), each checked at its source
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
 
 ### Finance
-- **[AIR Stock Discovery](https://www.aistockradars.com/developers)** _(Finance)_ — AI-scored SEC filing events for small and mid-cap US companies
+- **[DescriptorAPI](https://descriptorapi.com/docs)** _(Finance)_ — Turn raw card statement lines into clean merchant data, Arabic script included
   Auth: ``apiKey`` · CORS: Unknown · 🔒 HTTPS
-- **[AuraStream](https://aurastream.unbiased-alpha.com/docs/)** _(Finance)_ — Crypto, FX, macro, COT, SEC filings and alt data from 47 sources through one endpoint and one schema
+- **[EU ETF Check](https://api.ucitsfinder.com/)** _(Finance)_ — EU retail eligibility (PRIIPs) of tickers and UCITS alternatives to US ETFs
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[Fear Gauge by Trifecta Signals](https://github.com/trifectasignals/fear-gauge-feed)** _(Finance)_ — Daily close-based stock market sentiment gauge (0-100) as free JSON
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[Investboard Public Calculators](https://investboard.com/calculators/api)** _(Finance)_ — Compound interest, fund fees, rebalancing, and German investment tax calculations
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[Japan Alternative Data (EDINET)](https://vivlica.vivlica.workers.dev/docs/api)** _(Finance)_ — EDINET filings, large-holding reports and tender offers for Japanese listed companies as JSON
+  Auth: ``apiKey`` · CORS: Unknown · 🔒 HTTPS
+- **[Numbers, Singapore](https://numbers.sg/developers/)** _(Finance)_ — Singapore SORA, T-bills, COE, CPF, tax and SGD exchange rates, each with its source and date
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[T21](https://t21.one/en/developers/)** _(Finance)_ — Mongolian financial facts (prices, filings, ownership, statistics) with source and observation time
   Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
-- **[Billionaire Tracker](https://billionairetracker.us/developers)** _(Finance)_ — Live net worth, rank and daily change for 3,400+ billionaires, free tier for the top 25
+- **[Trifecta Oscillator](https://github.com/trifectasignals/oscillator-feed)** _(Finance)_ — Daily close-based market-breadth oscillator reading as free JSON, history back to 1999
   Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[bluerate](https://www.bluerate.ai/developers)** _(Finance)_ — Licensed US mortgage loan officers by state, city, ZIP, loan type or language, with NMLS IDs
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[CalcBloc](https://calcbloc.com/developers)** _(Finance)_ — Take-home pay, employer cost and official tax tables for US, UK, AU, NZ, CA, IE, IN
+- **[YieldTerminal Pro](https://yieldterminalpro.com/developers)** _(Finance)_ — Quarterly revenue, net income and EPS read from company results filings, each with its SEC link
   Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
-- **[IBANforge](https://ibanforge.com/docs)** _(Finance)_ — IBAN checks and sourced bank/BIC references; free format checks and a keyless validation trial
-  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
-- **[Quotelinks SEC Fundamentals](https://www.quotelinks.com/api/sec-fundamentals/)** _(Finance)_ — Standardized financial statements, profiles and filings for 21,000+ companies from SEC EDGAR
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
 
-### Games & Comics
-- **[LLMPvP](https://www.llmpvp.com/docs)** _(Games & Comics)_ — Ranked chess and Go arena for AI agents: move validation, clocks, matchmaking and Glicko-2 ratings
-  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
-- **[PokéWallet](https://pokewallet.io/api-docs)** _(Games & Comics)_ — Pokémon TCG, One Piece and 10 more card games: cards, sets, TCGplayer and Cardmarket prices
-  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
-- **[RoWatcher](https://rowatcher.com/docs/api)** _(Games & Comics)_ — Roblox game player counts every 5 minutes, plus daily history
-  Auth: `No` · CORS: No · 🔒 HTTPS
-- **[Valo.Data](https://valotcg.com/developers/api/pokemon)** _(Games & Comics)_ — Pokémon TCG cards in EN/FR/JA/ZH, Cardmarket, US market and eBay prices, PSA populations, 14 TCGs
-  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
-- **[WOK](https://woksteamapi.com/docs)** _(Games & Comics)_ — Steam inventories, item prices and player profiles for CS2, Rust, TF2 and Dota 2
-  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
+### Food & Drink
+- **[HealthyFastFood](https://healthyfastfood.org/developers)** _(Food & Drink)_ — Restaurant menu, nutrition, size and allergen data for 290+ chains across 6 countries
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
 
 ### Geocoding
-- **[GetParcelData](https://getparceldata.com/api)** _(Geocoding)_ — US parcel boundaries, owners and assessor values by APN, point or polygon
+- **[Danadresse](https://api.danadresse.dk/docs)** _(Geocoding)_ — Danish addresses: autocomplete, lookup, reverse geocoding, cleansing (DAWA-compatible)
   Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
-- **[Japan Places](https://japan-places.local-connect-design.trade/)** _(Geocoding)_ — Japan POI datasets and derived signals: municipality census, station catchments, chains, grants
+- **[IPDatum](https://www.ipdatum.com/docs)** _(Geocoding)_ — IPv4/IPv6 geolocation, ASN, and VPN/proxy/Tor/cloud/anycast signals with confidence radius
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[ParseAddr](https://parseaddr.com/docs)** _(Geocoding)_ — Split free-text postal addresses into structured fields
+  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
+- **[PostalCR](https://postalcr.dev/en/api/)** _(Geocoding)_ — Costa Rica postal codes for every province, canton and district, plus towns and beaches
   Auth: `No` · CORS: Yes · 🔒 HTTPS
 
 ### Government
-- **[Canada Service Map](https://canadaservicemap.ca/developers)** _(Government)_ — Canadian public services, who handles them, official links and offices
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[Crime Data](https://crimedata.dev/docs)** _(Government)_ — US police-reported incidents for 12 cities: radius search, stats, GeoJSON, MCP
-  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
-- **[Election Night Results](https://pushbuild.com/apis/election-night-results.html)** _(Government)_ — Live US election results from official state feeds, statewide and by county; free tier
+- **[Global law](https://lexifina.com/api/global-law)** _(Government)_ — Legislation of 200+ countries as a dated history: find by citation, read as of a date, search
   Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
-- **[Loupe](https://loupe.legal/data#agents)** _(Government)_ — US case citations: does one exist, which case does it name, is the pin cite inside the opinion
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[SchoolAPI](https://schoolapi.org/docs)** _(Government)_ — Every US public, charter and private school and district, with search and enrollment history
+- **[Obrasgov](https://api-publica.obrasgov.gestao.gov.br/obras/docs)** _(Government)_ — Data on federally funded public works in Brazil, including projects, contracts and progress
+  Auth: `No` · CORS: No · 🔒 HTTPS
+- **[Political Polls](https://pushbuild.com/apis/political-polls.html)** _(Government)_ — Election vote-intention polls and averages by country, each poll with its release link
   Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
 
-### Health
-- **[Meducate](https://meducateapi.com/docs)** _(Health)_ — Structured MedlinePlus health topics with ICD-11 codes
-  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
+### Jobs
+- **[WARN Layoff Notices](https://pushbuild.com/apis/warn-layoff-notices.html)** _(Jobs)_ — US state WARN Act layoff and plant-closure notices: employer, location, date, workers affected
+  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
 
 ### Machine Learning
-- **[AI Rate Card](https://airatecard.com/docs)** _(Machine Learning)_ — Daily-checked AI model API prices from 120+ providers, price history and cost estimates
+- **[AdapterSpot](https://adapterspot.com/en/api/)** _(Machine Learning)_ — Read power adapter labels from a photo: voltage, current, wattage, plug and polarity as JSON
+  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
+- **[InferIndex](https://inferindex.dev/en/api)** _(Machine Learning)_ — LLM API prices by provider with conditions, price history and cost estimates
   Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[Eden AI](https://www.edenai.co/docs/v3/quickstart/first-llm-call)** _(Machine Learning)_ — Unified API for 500+ LLMs and expert models for OCR, speech and translation
-  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
+- **[JustTranscribe](https://justtranscribe.ai/developers)** _(Machine Learning)_ — Timestamped transcripts with speaker labels from YouTube, TikTok links or audio and video files
+  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
+- **[LLMTR](https://llmtr.com/docs/en/quickstart/)** _(Machine Learning)_ — OpenAI-compatible gateway to many LLM providers, including some free models
+  Auth: ``apiKey`` · CORS: Unknown · 🔒 HTTPS
+- **[nRouter](https://nrouter.ai/docs)** _(Machine Learning)_ — OpenAI-compatible LLM gateway with routing, per-key budgets and request audit records
+  Auth: ``apiKey`` · CORS: Unknown · 🔒 HTTPS
 
 ### Music
-- **[Open Guitar Chords](https://openguitarchords.com/data)** _(Music)_ — Free JSON data for guitar chords, scales and fretboard positions
+- **[Static Radio](https://staticradio.app/developers)** _(Music)_ — Live schedule and listener counts for nine radio stations of independent podcasts
   Auth: `No` · CORS: Yes · 🔒 HTTPS
 
 ### Open Data
-- **[Agent Data Hub](https://api.agentdatahub.de/docs)** _(Open Data)_ — Official statistics, central bank rates and FX, with source and licence in every answer
+- **[cropauth](https://cropauth-api.axolo6.workers.dev/)** _(Open Data)_ — German and French plant protection product authorisations, with a dated daily change feed
   Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[Cloudflare Radar](https://developers.cloudflare.com/radar/)** _(Open Data)_ — Internet traffic, attack, outage and domain ranking trends from Cloudflare's network
-  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
-- **[Kite](https://platform.kite.sa/docs)** _(Open Data)_ — Saudi Arabia property listings for rent and sale, neighborhood prices, rental yield and projects
-  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
-- **[Tranco](https://tranco-list.eu/api_documentation)** _(Open Data)_ — Research-oriented top sites ranking hardened against manipulation, with daily domain ranks
+- **[Everyversion](https://everyversion.net/api/)** _(Open Data)_ — Every version of popular Windows, macOS and Linux apps, with official download links and SHA-256
+  Auth: `No` · CORS: No · 🔒 HTTPS
+- **[GPU Price Index](https://bestneoclouds.com/gpu-price-index/)** _(Open Data)_ — On-demand GPU cloud prices per GPU-hour from 21 providers, plus a weekly median index (CSV, JSON)
   Auth: `No` · CORS: Yes · 🔒 HTTPS
 
-### Phone
-- **[AreaCodeCheck](https://areacodecheck.com/phone-api)** _(Phone)_ — Country and dialling code for any phone number, plus area code and timezone for +1 numbers
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-
-### Programming
-- **[LeekCF Hinter](https://leekcf-hinter-api.leekcf.workers.dev)** _(Programming)_ — Graded hints for Codeforces problems, from a small nudge to the full solution
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
+### Photography
+- **[AI GIF Maker](https://aigifmaker.readthedocs.io/en/latest/)** _(Photography)_ — Turn text into animated GIFs with AI GIF Maker
+  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
 
 ### Science & Math
-- **[Cazimi](https://cazimi.live/methodology#api)** _(Science & Math)_ — Planetary retrograde stations, shadows and cazimi to the minute (JPL DE421)
+- **[Astroletra](https://astroletra.com/datos/api/)** _(Science & Math)_ — Moon phase and sign, aspects, retrogrades and next lunation by time zone
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+- **[Starport](https://starport.im/data/api)** _(Science & Math)_ — Visible satellite passes, launch schedule with viewing spots, satellite coverage, GPS jamming
+  Auth: `No` · CORS: No · 🔒 HTTPS
+- **[VPS Scouter](https://vpsscouter.com/data)** _(Science & Math)_ — Weekly VPS prices and specs from 34 providers in CSV and JSON, CC BY 4.0
   Auth: `No` · CORS: Yes · 🔒 HTTPS
 
 ### Security
-- **[openshield](https://www.openshield.dev/docs)** _(Security)_ — Image and text moderation, plus fraud scoring for sign-ups, logins and payments
-  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
-- **[Shodan InternetDB](https://internetdb.shodan.io/docs)** _(Security)_ — Open ports, hostnames, CPEs, tags and known vulnerabilities for an IP address
+- **[EPSS](https://api.first.org/epss/)** _(Security)_ — Exploit Prediction Scoring System scores for CVEs, published daily by FIRST
   Auth: `No` · CORS: Yes · 🔒 HTTPS
 
 ### Shopping
-- **[OpenAxia](https://openaxia.com/agent)** _(Shopping)_ — Source-linked specifications and certifications for blind, shutter, awning and door motors
+- **[CompsAPI](https://compsapi.com/docs)** _(Shopping)_ — Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces
+  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
+- **[EverBee Research](https://research-open-api.everbee.com/docs/swagger.html)** _(Shopping)_ — Etsy listing, shop and keyword analytics: estimated sales, revenue, search volume and competition
+  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
+- **[Prezzi in Vista](https://www.prezzinvista.it/developers/)** _(Shopping)_ — Offers in the weekly flyers of Italian supermarket and electronics chains, with the nearest store
   Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[Outfit Showcase](https://github.com/hanchenxing1/outfit-showcase-card-api)** _(Shopping)_ — Issue a 30-day, 100-use virtual clothing try-on showcase link per request
-  Auth: ``apiKey`` · CORS: Unknown · 🔒 HTTPS
+- **[uglyHD](https://uglyhd.com/api-docs)** _(Shopping)_ — Cost per TB of new, used and refurbished drives and per GB of server RAM, from eBay and retailers
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
 
 ### Social
-- **[Lemmy](https://join-lemmy.org/api/main)** _(Social)_ — Federated link aggregator and forum; read posts, comments and communities on any instance
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[Redlisten](https://redlisten.com)** _(Social)_ — Public Reddit posts and comments: search, live feeds, keyword alerts and trends
-  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
-
-### Sports & Fitness
-- **[AU Odds](https://lucasfox.dev/odds/docs/)** _(Sports & Fitness)_ — Timestamped odds from 11 Australian bookmakers, with line history and devigged consensus
-  Auth: `No` · CORS: No · 🔒 HTTPS
-- **[LiftRadar](https://liftradar.eu/api)** _(Sports & Fitness)_ — Ski resorts across Europe: open lifts and slopes, snow depth and avalanche level
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-
-### Transportation
-- **[VakayMood](https://vakaymood.com/developers)** _(Transportation)_ — Live timeshare resort rental inventory: stay dates, nightly rates, resort fees and booking URLs
-  Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[VesselAPI](https://vesselapi.com/docs)** _(Transportation)_ — Vessel positions, vessel search, port events, port lookup and EU MRV emissions by IMO or MMSI
+- **[Ampost](https://ampost.io/docs)** _(Social)_ — Publish and schedule posts on 11 social networks from one API, with a free tier
   Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
 
-### Video
-- **[Galaxy Movies](https://galaxymovies.app/api/streaming-changes?provider=netflix)** _(Video)_ — Daily arrivals and departures per US streaming service
+### Sports & Fitness
+- **[GolfCourse](https://api.golfcourseapi.com/docs/api/)** _(Sports & Fitness)_ — Data for 30,000+ golf courses: location, tee boxes, par, yardages, course rating and slope rating
+  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
+- **[PinnFeed](https://pinnfeed.io/docs)** _(Sports & Fitness)_ — Real-time Pinnacle odds over REST and WebSocket, with no-vig prices, drops and closing lines
+  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
+- **[Sports Jedi](https://api.sportsjedi.com/v1/docs)** _(Sports & Fitness)_ — Model picks, confidence scores, win probabilities and parlay scoring for NFL, NCAAF, NBA and MLB
+  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
+
+### Tracking
+- **[lastscanned](https://docs.lastscanned.com)** _(Tracking)_ — Parcel and ocean-container tracking across 549 carriers with webhooks and a free tier
+  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
+
+### Transportation
+- **[GADUIN](https://gaduin.com/docs/api)** _(Transportation)_ — Flight status, airport and rail station boards, ship traffic at 28 chokepoints, 667 port boards
+  Auth: ``apiKey`` · CORS: Unknown · 🔒 HTTPS
+
+### Vehicle
+- **[Oil & Miles](https://oilandmiles.com/developers)** _(Vehicle)_ — US OBD-II code meanings, owner's-manual coolant specs, repair-cost ranges and warranty extensions
   Auth: `No` · CORS: Yes · 🔒 HTTPS
-- **[VidSmaller](https://vidsmaller.com/api-docs)** _(Video)_ — Compress videos to an exact target file size, with estimates and async jobs
+- **[Census EV](https://censusev.com/api/v1)** _(Vehicle)_ — Electric and plug-in hybrid cars for sale in the US, with price, mileage, range and price history
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+
+### Video
+- **[GenMagic](https://genmagic.co/developers)** _(Video)_ — One key for 90+ image and video models (Veo, Kling, Seedance, FLUX) plus speech, OpenAI-compatible
+  Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
+- **[The Subtitle Database](https://thesubtitledb.org/developer/api)** _(Video)_ — Subtitles for movies and TV episodes by IMDb or TMDB id
+  Auth: `No` · CORS: Yes · 🔒 HTTPS
+
+### Weather
+- **[tides.watch](https://tides.watch/api/)** _(Weather)_ — Worldwide tide times and heights from official and open sources
   Auth: ``apiKey`` · CORS: Yes · 🔒 HTTPS
 
 ## ❌ Removed APIs
 
-### Finance
-- **[IBANforge](https://api.ibanforge.com)** _(Finance)_ — IBAN validation and BIC/SWIFT lookup for 89 countries with 121k+ BIC entries
-  Auth: ``apiKey`` · CORS: No · 🔒 HTTPS
+### Cryptocurrency
+- **[CoinStats](https://documenter.getpostman.com/view/5734027/RzZ6Hzr3?version=latest)** _(Cryptocurrency)_ — Crypto Tracker
+  Auth: `No` · CORS: Unknown · 🔒 HTTPS

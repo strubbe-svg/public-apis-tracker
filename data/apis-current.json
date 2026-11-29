@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-22T15:53:53.640Z",
-  "count": 2519,
+  "fetchedAt": "2026-11-29T16:41:59.495Z",
+  "count": 2612,
   "entries": [
     {
       "API": "IPstack MCP",
@@ -10,6 +10,15 @@
       "Cors": "[Cursor](https://cursor.directory/plugins/apilayer-mcp-adapter) · [Glama](https://glama.ai/mcp/connectors/com.apilayer.mcp/apilayer-mcp-adapter)",
       "Category": "APIs Covered Under APILayer Suite!",
       "Link": "https://ipstack.com/mcp"
+    },
+    {
+      "API": "12happy",
+      "Description": "Create uptime monitors and read incidents, uptime and response times from an AI client",
+      "Auth": "`apiKey`",
+      "HTTPS": false,
+      "Cors": "[Glama](https://glama.ai/mcp/servers/12happyhq/12happy-mcp)",
+      "Category": "APIs Covered Under APILayer Suite!",
+      "Link": "https://github.com/12happyhq/12happy-mcp"
     },
     {
       "API": "aamio",
@@ -48,6 +57,15 @@
       "Link": "https://github.com/blockvectra/mcp"
     },
     {
+      "API": "Cambio Uruguay",
+      "Description": "Uruguayan exchange rates, rental listings, used cars and product prices; 29 read-only tools",
+      "Auth": "No",
+      "HTTPS": false,
+      "Cors": "[Glama](https://glama.ai/mcp/servers/eduair94/cambio-uruguay) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.eduair94/cambio-uruguay)",
+      "Category": "APIs Covered Under APILayer Suite!",
+      "Link": "https://github.com/eduair94/cambio-uruguay/tree/main/mcp"
+    },
+    {
       "API": "CartViral",
       "Description": "AI product videos, photos and ads for e-commerce from a product link or photos",
       "Auth": "`OAuth`",
@@ -64,6 +82,15 @@
       "Cors": "[Glama](https://glama.ai/mcp/servers/TheHiddenPandaDev/catastro_gps_mcp)",
       "Category": "APIs Covered Under APILayer Suite!",
       "Link": "https://github.com/TheHiddenPandaDev/catastro_gps_mcp"
+    },
+    {
+      "API": "CityOn",
+      "Description": "Polish real estate listings, apartment prices and 950k local businesses with opening hours",
+      "Auth": "No",
+      "HTTPS": false,
+      "Cors": "[Glama](https://glama.ai/mcp/connectors/pl.cityon/mcp)",
+      "Category": "APIs Covered Under APILayer Suite!",
+      "Link": "https://cityon.pl/asystent-ai"
     },
     {
       "API": "Company Facts",
@@ -129,6 +156,15 @@
       "Link": "https://dataandapis.com/mcp/setup"
     },
     {
+      "API": "Disban",
+      "Description": "Check if a signup email is disposable, free, an alias, testing, parked or unknown",
+      "Auth": "`apiKey`",
+      "HTTPS": false,
+      "Cors": "[Glama](https://glama.ai/mcp/connectors/io.disban/disban) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.disban)",
+      "Category": "APIs Covered Under APILayer Suite!",
+      "Link": "https://disban.io/docs#mcp"
+    },
+    {
       "API": "Dispola",
       "Description": "Same-day appointment openings at Quebec salons and clinics: hair, nails, massage, physio",
       "Auth": "No",
@@ -145,6 +181,15 @@
       "Cors": "[Glama](https://glama.ai/mcp/connectors/ai.edgechat/edgepedia)",
       "Category": "APIs Covered Under APILayer Suite!",
       "Link": "https://github.com/EdgePlat/edgepedia-mcp"
+    },
+    {
+      "API": "EU ETF Check",
+      "Description": "EU retail eligibility (PRIIPs) of tickers and UCITS alternatives to US ETFs",
+      "Auth": "No",
+      "HTTPS": false,
+      "Cors": "[MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.ucitsfinder/ucits-finder) · [Glama](https://glama.ai/mcp/connectors/com.ucitsfinder/ucits-finder)",
+      "Category": "APIs Covered Under APILayer Suite!",
+      "Link": "https://api.ucitsfinder.com/#mcp"
     },
     {
       "API": "EU Nordic Open Data",
@@ -183,6 +228,15 @@
       "Link": "https://kmcto.github.io/fmcsa-carrier-intelligence/"
     },
     {
+      "API": "Geo Govoy",
+      "Description": "Spanish address geocoding, departure-time travel matrices, DGT traffic and AEMET weather on routes",
+      "Auth": "`apiKey`",
+      "HTTPS": false,
+      "Cors": "[Cursor](https://cursor.directory/plugins/geo-govoy) · [Glama](https://glama.ai/mcp/connectors/es.govoy.geo/geo-govoy)",
+      "Category": "APIs Covered Under APILayer Suite!",
+      "Link": "https://geo.govoy.es"
+    },
+    {
       "API": "Git",
       "Description": "Read, search, diff, and commit to local Git repositories",
       "Auth": "No",
@@ -199,6 +253,15 @@
       "Cors": "[Glama](https://glama.ai/mcp/servers/@github/github-mcp-server)",
       "Category": "APIs Covered Under APILayer Suite!",
       "Link": "https://github.com/github/github-mcp-server"
+    },
+    {
+      "API": "Green Screen Memes",
+      "Description": "Search 2,600+ green screen meme video clips by reaction, see trending memes, get ffmpeg recipes",
+      "Auth": "`OAuth`",
+      "HTTPS": false,
+      "Cors": "[Glama](https://glama.ai/mcp/connectors/app.greenscreenmemes.api/green-screen-memes) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=app.greenscreenmemes.api/green-screen-memes)",
+      "Category": "APIs Covered Under APILayer Suite!",
+      "Link": "https://api.greenscreenmemes.app/mcp"
     },
     {
       "API": "HEY Research Lab",
@@ -235,6 +298,15 @@
       "Cors": "–",
       "Category": "APIs Covered Under APILayer Suite!",
       "Link": "https://indiainsurances.com/for-agents"
+    },
+    {
+      "API": "InferIndex MCP",
+      "Description": "LLM API prices by provider: cheapest offer, comparison, history and cost estimates",
+      "Auth": "No",
+      "HTTPS": false,
+      "Cors": "[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=inferindex)",
+      "Category": "APIs Covered Under APILayer Suite!",
+      "Link": "https://inferindex.dev/en/mcp"
     },
     {
       "API": "InjectScan",
@@ -291,6 +363,15 @@
       "Link": "https://api.master-setter.com"
     },
     {
+      "API": "Moedux",
+      "Description": "Brazilian personal finance: salary end date (Mar Vermelho), net pay, severance, FGTS",
+      "Auth": "No",
+      "HTTPS": false,
+      "Cors": "[Glama](https://glama.ai/mcp/connectors/io.github.jhonnysabino/moedux) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.jhonnysabino/moedux)",
+      "Category": "APIs Covered Under APILayer Suite!",
+      "Link": "https://github.com/jhonnysabino/moedux-agent-tools"
+    },
+    {
       "API": "Monocrawl",
       "Description": "Public posts, profiles, comments and products from 70+ social, shopping and search platforms",
       "Auth": "`apiKey`",
@@ -307,6 +388,15 @@
       "Cors": "[Glama](https://glama.ai/mcp/servers/77777R7/Octocrawl) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.77777R7/octocrawl)",
       "Category": "APIs Covered Under APILayer Suite!",
       "Link": "https://octocrawl.dev/docs/connect-mcp/"
+    },
+    {
+      "API": "Oil & Miles",
+      "Description": "US car data for agents: OBD-II code meanings, coolant specs, repair costs, warranty extensions",
+      "Auth": "No",
+      "HTTPS": false,
+      "Cors": "[Glama](https://glama.ai/mcp/connectors/com.oilandmiles/oil-and-miles) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=oil-and-miles)",
+      "Category": "APIs Covered Under APILayer Suite!",
+      "Link": "https://oilandmiles.com/developers"
     },
     {
       "API": "OpenApps",
@@ -352,6 +442,15 @@
       "Cors": "[Glama](https://glama.ai/mcp/connectors/com.pourwire/pourwire) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.pourwire)",
       "Category": "APIs Covered Under APILayer Suite!",
       "Link": "https://pourwire.com/mcp"
+    },
+    {
+      "API": "Qelka",
+      "Description": "Phone, email and IP validation plus IBAN, VAT, VIN, LEI and sanctions checks for agents",
+      "Auth": "`apiKey`",
+      "HTTPS": false,
+      "Cors": "[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.qelka)",
+      "Category": "APIs Covered Under APILayer Suite!",
+      "Link": "https://qelka.com/mcp"
     },
     {
       "API": "RealMarket",
@@ -462,6 +561,15 @@
       "Link": "https://github.com/sofya-co/sofya-mcp"
     },
     {
+      "API": "Suumer",
+      "Description": "Local US events by town, date and kind, each checked at its source",
+      "Auth": "No",
+      "HTTPS": false,
+      "Cors": "[Glama](https://glama.ai/mcp/connectors/com.suumer/events)",
+      "Category": "APIs Covered Under APILayer Suite!",
+      "Link": "https://github.com/suumer-app/suumer-events"
+    },
+    {
       "API": "TextKit",
       "Description": "Send and receive SMS, verify phones and buy US and Canada numbers from an agent",
       "Auth": "`OAuth`",
@@ -498,6 +606,15 @@
       "Link": "https://docs.twinbay.ai/mcp-server"
     },
     {
+      "API": "Unique.domains",
+      "Description": "Find the strongest domain names you can still buy and analyse any one in depth with an AI assistant",
+      "Auth": "No",
+      "HTTPS": false,
+      "Cors": "[Glama](https://glama.ai/mcp/connectors/domains.unique/mcp-server) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=domains.unique/mcp-server)",
+      "Category": "APIs Covered Under APILayer Suite!",
+      "Link": "https://github.com/UniqueDomains/mcp-server"
+    },
+    {
       "API": "US Recalls",
       "Description": "Check US recalls from 9 agencies by UPC, model, NDC, lot or VIN; 4 read-only tools",
       "Auth": "`apiKey`",
@@ -532,6 +649,15 @@
       "Cors": "[Glama](https://glama.ai/mcp/servers/RAAAAAGEEEEE/vuntum-mcp)",
       "Category": "APIs Covered Under APILayer Suite!",
       "Link": "https://github.com/RAAAAAGEEEEE/vuntum-mcp"
+    },
+    {
+      "API": "Waitlyze",
+      "Description": "Open-source waitlist platform: launch pages, referral fraud checks, analytics and broadcasts",
+      "Auth": "`OAuth`",
+      "HTTPS": false,
+      "Cors": "[Glama](https://glama.ai/mcp/connectors/com.waitlyze/waitlyze) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=waitlyze)",
+      "Category": "APIs Covered Under APILayer Suite!",
+      "Link": "https://waitlyze.com/docs/mcp"
     },
     {
       "API": "XposedOrNot",
@@ -1128,6 +1254,15 @@
       "Link": "https://api.artic.edu/docs/"
     },
     {
+      "API": "ColorID",
+      "Description": "Closest paint colors to any hex across 35 brands and RAL, plus search by color name or code",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Art & Design",
+      "Link": "https://colorid.org/api/"
+    },
+    {
       "API": "Colormind",
       "Description": "Color scheme generator",
       "Auth": "No",
@@ -1171,6 +1306,15 @@
       "Cors": "Unknown",
       "Category": "Art & Design",
       "Link": "https://dummyimage.com/"
+    },
+    {
+      "API": "DummyImg",
+      "Description": "Generate placeholder images of any size with custom text, colors, fonts and formats",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Art & Design",
+      "Link": "https://www.dummyimg.in/"
     },
     {
       "API": "EmojiHub",
@@ -1252,6 +1396,15 @@
       "Cors": "Unknown",
       "Category": "Art & Design",
       "Link": "https://img.icons8.com/"
+    },
+    {
+      "API": "Logoapi Favicons",
+      "Description": "Favicon for any website by domain: curated SVG, else the site's own favicon, else a name tile",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Art & Design",
+      "Link": "https://logoapi.sh/favicon"
     },
     {
       "API": "Lordicon",
@@ -1812,6 +1965,15 @@
       "Link": "https://openlibrary.org/developers/api"
     },
     {
+      "API": "OpenQuran",
+      "Description": "Free AI search that returns Quran surah and verse references from a plain-language query",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Books",
+      "Link": "https://openquran.app/en/developers"
+    },
+    {
       "API": "Penguin Publishing",
       "Description": "Books, book covers and related data",
       "Auth": "No",
@@ -1875,6 +2037,15 @@
       "Link": "https://runyankole-bible-api.vercel.app"
     },
     {
+      "API": "Sovereign Logos",
+      "Description": "Septuagint, KJV with Apocrypha, Geneva and WEB Bible text with citation links",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Books",
+      "Link": "https://sovereignlogos.com/developers"
+    },
+    {
       "API": "The Bible",
       "Description": "Everything you need from the Bible in one discoverable place",
       "Auth": "`apiKey`",
@@ -1927,6 +2098,15 @@
       "Cors": "Yes",
       "Category": "Business",
       "Link": "https://superset.apache.org/docs/api"
+    },
+    {
+      "API": "CEA Digital",
+      "Description": "Real estate LLC skip trace, video hook transcripts, eBay sold comps and building permits",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Business",
+      "Link": "https://ceadigital.io/tools"
     },
     {
       "API": "Charity Search",
@@ -2055,6 +2235,15 @@
       "Link": "https://www.gstinapi.in/docs"
     },
     {
+      "API": "Hailtrades",
+      "Description": "Emergency plumbers and electricians in Toronto/GTA: hours, call-out fees, licences",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Business",
+      "Link": "https://hailtrades.com/for-agents"
+    },
+    {
       "API": "Instatus",
       "Description": "Post to and update maintenance and incidents on your status page through an HTTP REST API",
       "Auth": "`apiKey`",
@@ -2128,7 +2317,7 @@
     },
     {
       "API": "Logoapi",
-      "Description": "Free SVG company logos by domain, plus search by name. No signup",
+      "Description": "SVG logos by domain, stock ticker or crypto symbol, plus favicons and search by name. No signup",
       "Auth": "No",
       "HTTPS": true,
       "Cors": "Yes",
@@ -2406,6 +2595,15 @@
       "Link": "https://api-production-24833.up.railway.app"
     },
     {
+      "API": "Vibe Manufacturing",
+      "Description": "Manufacturer directory with supplier matching, cost estimates and prototype sourcing plans",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Business",
+      "Link": "https://vibe-manufacturing.com/agents"
+    },
+    {
       "API": "Village",
       "Description": "Person and company enrichment plus warm introduction paths through your network",
       "Auth": "`apiKey`",
@@ -2485,6 +2683,15 @@
       "Cors": "Unknown",
       "Category": "Calendar",
       "Link": "https://svatky.adresa.info"
+    },
+    {
+      "API": "EventCompletion",
+      "Description": "Source-verified dates for sports events, festivals and French school holidays",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Calendar",
+      "Link": "https://eventcompletion.com/agents"
     },
     {
       "API": "Festivo Public Holidays",
@@ -2955,6 +3162,15 @@
       "Link": "https://alphagrowth.io/openapi.json"
     },
     {
+      "API": "BaniPool",
+      "Description": "Multichain DEX liquidity pools (Uniswap, Aerodrome, Orca, Raydium) with TVL, volume and fee APR",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Cryptocurrency",
+      "Link": "https://banipool.com/docs/api"
+    },
+    {
       "API": "Binance",
       "Description": "Exchange for Trading Cryptocurrencies based in China",
       "Auth": "`apiKey`",
@@ -3298,12 +3514,12 @@
     },
     {
       "API": "CoinStats",
-      "Description": "Crypto Tracker",
-      "Auth": "No",
+      "Description": "Crypto prices, market data, wallet balances and news",
+      "Auth": "`apiKey`",
       "HTTPS": true,
-      "Cors": "Unknown",
+      "Cors": "Yes",
       "Category": "Cryptocurrency",
-      "Link": "https://documenter.getpostman.com/view/5734027/RzZ6Hzr3?version=latest"
+      "Link": "https://coinstats.app/api-docs"
     },
     {
       "API": "CoinXview",
@@ -3783,6 +3999,15 @@
       "Link": "https://sochain.com/docs"
     },
     {
+      "API": "SODAX",
+      "Description": "Cross-network swap quotes and intents across 20+ networks, plus token, price and intent data",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Cryptocurrency",
+      "Link": "https://docs.sodax.com/developers/http-api"
+    },
+    {
       "API": "Solana JSON RPC",
       "Description": "Provides various endpoints to interact with the Solana Blockchain",
       "Auth": "No",
@@ -4260,6 +4485,15 @@
       "Link": "https://api.attestwire.com/docs"
     },
     {
+      "API": "CheckVAT",
+      "Description": "UK and EU VAT number checks: live EU VIES lookups and UK format and check digit validation",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Data Validation",
+      "Link": "https://checkvatnumber.co.uk/vat-api"
+    },
+    {
       "API": "EU VAT Format Check",
       "Description": "EU VAT format and check-digit checker for 11 countries (format only, not a registration check)",
       "Auth": "`apiKey`",
@@ -4303,6 +4537,15 @@
       "Cors": "Unknown",
       "Category": "Data Validation",
       "Link": "http://www.purgomalum.com"
+    },
+    {
+      "API": "Qelka",
+      "Description": "Validate phones, verify emails, analyze IPs, check IBAN, VAT, VIN and LEI; free tier",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Data Validation",
+      "Link": "https://qelka.com/docs"
     },
     {
       "API": "RevAddress",
@@ -4420,6 +4663,15 @@
       "Cors": "Unknown",
       "Category": "Development",
       "Link": "https://userstack.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers"
+    },
+    {
+      "API": "12happy",
+      "Description": "Create uptime monitors and read incidents, uptime and response times; the free plan includes a key",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Development",
+      "Link": "https://be.12hpy.com/docs/api"
     },
     {
       "API": "24 Pull Requests",
@@ -4962,6 +5214,15 @@
       "Link": "https://isitdownstatus.com"
     },
     {
+      "API": "DuckDuckGo",
+      "Description": "Instant answers, abstracts and definitions",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Development",
+      "Link": "https://api.duckduckgo.com/"
+    },
+    {
       "API": "EndOfLife.date",
       "Description": "Software end-of-life dates and support lifecycles",
       "Auth": "No",
@@ -4969,6 +5230,15 @@
       "Cors": "Yes",
       "Category": "Development",
       "Link": "https://endoflife.date/docs/api"
+    },
+    {
+      "API": "EnrichedNow",
+      "Description": "Structured JSON records from 450+ ready-made scrapers across 200+ sites",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Development",
+      "Link": "https://docs.enrichednow.com"
     },
     {
       "API": "Enterno",
@@ -5005,6 +5275,15 @@
       "Cors": "No",
       "Category": "Development",
       "Link": "https://framejet.dev/docs"
+    },
+    {
+      "API": "FreeQrly",
+      "Description": "Generate static QR codes (URL, WiFi, vCard, text, geo) as SVG or PNG. Free, no API key",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Development",
+      "Link": "https://freeqrly.com/developers/"
     },
     {
       "API": "GeekFlare",
@@ -5284,6 +5563,15 @@
       "Cors": "Unknown",
       "Category": "Development",
       "Link": "https://hipsum.co"
+    },
+    {
+      "API": "Hundredth Run GPU Prices",
+      "Description": "GPU rental prices from 25 cloud providers with source URLs, as static JSON and CSV, CC BY 4.0",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Development",
+      "Link": "https://hundredthrun-compute-desk.pages.dev/open-data"
     },
     {
       "API": "Hunter",
@@ -6510,6 +6798,15 @@
       "Link": "https://tinymind.eu/api/"
     },
     {
+      "API": "Tool Chest Co",
+      "Description": "Free JSON utilities: random numbers, dice, coin, passwords, unscramble, shuffle",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Development",
+      "Link": "https://toolchestco.com/#api"
+    },
+    {
       "API": "ToolForte",
       "Description": "Deterministic utilities: IBAN/VAT validation, cron parsing, regex, diffs, Dutch holidays, test data",
       "Auth": "`apiKey`",
@@ -6528,6 +6825,15 @@
       "Link": "https://cf-workers-demo.pianfox345.workers.dev"
     },
     {
+      "API": "TradingAIHub",
+      "Description": "Directory of finance and trading AI tools (MCP servers, agent skills, APIs), re-checked weekly",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Development",
+      "Link": "https://tradingaihub.com/developers/"
+    },
+    {
       "API": "Tyk",
       "Description": "Api and service management platform",
       "Auth": "`apiKey`",
@@ -6544,6 +6850,24 @@
       "Cors": "Yes",
       "Category": "Development",
       "Link": "https://unfurlr.onrender.com/docs"
+    },
+    {
+      "API": "Unique.domains",
+      "Description": "Analyse any domain name in depth and search 34 million one-word names for the right one to buy",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Development",
+      "Link": "https://unique.domains/api"
+    },
+    {
+      "API": "UrlChart",
+      "Description": "Chart images from a URL, compatible with Google Image Charts; free tier without a key",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Development",
+      "Link": "https://urlchart.com"
     },
     {
       "API": "URLpipe",
@@ -6996,6 +7320,15 @@
       "Link": "https://docstruct.pages.dev"
     },
     {
+      "API": "EditPDF Tools",
+      "Description": "Compress PDF files over HTTPS with 3 quality levels. Free tier: 30 files/month, up to 10 MB",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Documents & Productivity",
+      "Link": "https://editpdf.tools/compress-pdf-api"
+    },
+    {
       "API": "Emboss",
       "Description": "Make PDF forms fillable, fill them from JSON or documents, and read filled forms back",
       "Auth": "`apiKey`",
@@ -7095,6 +7428,15 @@
       "Link": "https://kaijuconverter.com/api-docs"
     },
     {
+      "API": "makesPDF",
+      "Description": "Render Markdown or data-filled templates to accessible PDF/UA-1 and PDF/A-2A PDFs; free tier",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Documents & Productivity",
+      "Link": "https://makespdf.com/docs/api"
+    },
+    {
       "API": "Mattermost",
       "Description": "An open source platform for developer collaboration",
       "Auth": "`OAuth`",
@@ -7156,6 +7498,15 @@
       "Cors": "Yes",
       "Category": "Documents & Productivity",
       "Link": "https://optiic.dev"
+    },
+    {
+      "API": "PagedPDF",
+      "Description": "Convert HTML to PDF in current Chrome, with repeating table headers and page numbers",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Documents & Productivity",
+      "Link": "https://pagedpdf.com/docs/"
     },
     {
       "API": "PandaDoc",
@@ -7329,6 +7680,15 @@
       "Link": "https://teamsort.world/developers"
     },
     {
+      "API": "TexToolsAI",
+      "Description": "Convert Markdown to sanitized HTML",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Unknown",
+      "Category": "Documents & Productivity",
+      "Link": "https://texttoolsai.org"
+    },
+    {
       "API": "The Drive AI",
       "Description": "Extract and analyze data from 107+ file types and URLs into structured JSON, with a free tier",
       "Auth": "`apiKey`",
@@ -7417,6 +7777,15 @@
       "Cors": "Unknown",
       "Category": "Email",
       "Link": "https://mailboxlayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers"
+    },
+    {
+      "API": "AgentiSend",
+      "Description": "Transactional email API for apps, with per-key send budgets and a kill switch for AI agents",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Email",
+      "Link": "https://agentisend.com/docs"
     },
     {
       "API": "AGPC Domain Check",
@@ -7662,6 +8031,15 @@
       "Link": "https://mailfornet.com/api"
     },
     {
+      "API": "MailMint",
+      "Description": "Parse inbound emails into JSON fields you define, each with a confidence score and evidence",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Email",
+      "Link": "https://mailmint.app.mintapis.com/docs"
+    },
+    {
       "API": "MailRambo",
       "Description": "Verify email deliverability with a strict yes/no, disposable and catch-all detection",
       "Auth": "`apiKey`",
@@ -7698,6 +8076,15 @@
       "Link": "https://mailtrap.io"
     },
     {
+      "API": "MyTempMail",
+      "Description": "Disposable receive-only inboxes for testing signup and verification emails",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Email",
+      "Link": "https://mytempmail.cc/developers/"
+    },
+    {
       "API": "Nitrosend",
       "Description": "Send marketing and transactional email; manage contacts, segments and flows",
       "Auth": "`apiKey`",
@@ -7723,6 +8110,15 @@
       "Cors": "Unknown",
       "Category": "Email",
       "Link": "https://rankfabrik.com/produits/verification"
+    },
+    {
+      "API": "Sendfinery",
+      "Description": "Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and analyze email headers",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Email",
+      "Link": "https://sendfinery.com/docs"
     },
     {
       "API": "Sendgrid",
@@ -8247,6 +8643,15 @@
       "Link": "https://developer.nrel.gov/docs/solar/pvwatts/v6/"
     },
     {
+      "API": "Rebase Grid",
+      "Description": "European electricity prices, load, generation, forecasts and cross-border flows",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Environment",
+      "Link": "https://grid.rebase.energy/docs/v1"
+    },
+    {
       "API": "sensor.community",
       "Description": "Community air quality sensor network data worldwide",
       "Auth": "`User-Agent`",
@@ -8389,6 +8794,15 @@
       "Cors": "Unknown",
       "Category": "Events",
       "Link": "https://platform.seatgeek.com/"
+    },
+    {
+      "API": "Suumer",
+      "Description": "Local US events by town and date (trivia, live music, karaoke), each checked at its source",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Events",
+      "Link": "https://suumer.com/api"
     },
     {
       "API": "Things To Do",
@@ -8625,6 +9039,15 @@
       "Link": "https://intel.degenscan.io/docs"
     },
     {
+      "API": "DescriptorAPI",
+      "Description": "Turn raw card statement lines into clean merchant data, Arabic script included",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Unknown",
+      "Category": "Finance",
+      "Link": "https://descriptorapi.com/docs"
+    },
+    {
       "API": "Dino.markets",
       "Description": "Matched Kalshi and Polymarket prediction-market data, cross-venue spreads",
       "Auth": "`apiKey`",
@@ -8688,6 +9111,15 @@
       "Link": "https://estimatetax.net/api/"
     },
     {
+      "API": "EU ETF Check",
+      "Description": "EU retail eligibility (PRIIPs) of tickers and UCITS alternatives to US ETFs",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Finance",
+      "Link": "https://api.ucitsfinder.com/"
+    },
+    {
       "API": "FarmDash",
       "Description": "DeFi intelligence, protocol risk, yield simulation plus 84 MCP agent tools, free Scout tier",
       "Auth": "`apiKey`",
@@ -8695,6 +9127,15 @@
       "Cors": "Yes",
       "Category": "Finance",
       "Link": "https://www.farmdash.one/agents"
+    },
+    {
+      "API": "Fear Gauge by Trifecta Signals",
+      "Description": "Daily close-based stock market sentiment gauge (0-100) as free JSON",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Finance",
+      "Link": "https://github.com/trifectasignals/fear-gauge-feed"
     },
     {
       "API": "Fed Treasury",
@@ -8931,6 +9372,15 @@
       "Link": "https://intrinio.com/"
     },
     {
+      "API": "Investboard Public Calculators",
+      "Description": "Compound interest, fund fees, rebalancing, and German investment tax calculations",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Finance",
+      "Link": "https://investboard.com/calculators/api"
+    },
+    {
       "API": "Invoice & Payment ID Validator",
       "Description": "Validate IBAN, BIC, EU VAT (live VIES), UK VAT and EIN, with a pay/review/hold payee check",
       "Auth": "`apiKey`",
@@ -8938,6 +9388,15 @@
       "Cors": "Unknown",
       "Category": "Finance",
       "Link": "https://rapidapi.com/MohamedBahaa/api/invoice-payment-id-validator"
+    },
+    {
+      "API": "Japan Alternative Data (EDINET)",
+      "Description": "EDINET filings, large-holding reports and tender offers for Japanese listed companies as JSON",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Unknown",
+      "Category": "Finance",
+      "Link": "https://vivlica.vivlica.workers.dev/docs/api"
     },
     {
       "API": "Klarna",
@@ -9064,6 +9523,15 @@
       "Cors": "Unknown",
       "Category": "Finance",
       "Link": "https://nubra.io/products/api/docs/"
+    },
+    {
+      "API": "Numbers, Singapore",
+      "Description": "Singapore SORA, T-bills, COE, CPF, tax and SGD exchange rates, each with its source and date",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Finance",
+      "Link": "https://numbers.sg/developers/"
     },
     {
       "API": "OpenFIGI",
@@ -9273,6 +9741,15 @@
       "Link": "https://dataandapis.com/apis/sanctions"
     },
     {
+      "API": "T21",
+      "Description": "Mongolian financial facts (prices, filings, ownership, statistics) with source and observation time",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Finance",
+      "Link": "https://t21.one/en/developers/"
+    },
+    {
       "API": "Tax Data",
       "Description": "Instant VAT number and tax validation across the globe",
       "Auth": "`apiKey`",
@@ -9334,6 +9811,15 @@
       "Cors": "Yes",
       "Category": "Finance",
       "Link": "https://tradoshi.com/en/developers"
+    },
+    {
+      "API": "Trifecta Oscillator",
+      "Description": "Daily close-based market-breadth oscillator reading as free JSON, history back to 1999",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Finance",
+      "Link": "https://github.com/trifectasignals/oscillator-feed"
     },
     {
       "API": "Twelve Data",
@@ -9442,6 +9928,15 @@
       "Cors": "Yes",
       "Category": "Finance",
       "Link": "https://www.yahoofinanceapi.com/"
+    },
+    {
+      "API": "YieldTerminal Pro",
+      "Description": "Quarterly revenue, net income and EPS read from company results filings, each with its SEC link",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Finance",
+      "Link": "https://yieldterminalpro.com/developers"
     },
     {
       "API": "YNAB",
@@ -9595,6 +10090,15 @@
       "Cors": "Unknown",
       "Category": "Food & Drink",
       "Link": "https://www.fruityvice.com"
+    },
+    {
+      "API": "HealthyFastFood",
+      "Description": "Restaurant menu, nutrition, size and allergen data for 290+ chains across 6 countries",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Food & Drink",
+      "Link": "https://healthyfastfood.org/developers"
     },
     {
       "API": "IndiaRestros",
@@ -11037,6 +11541,15 @@
       "Link": "https://countrystatecity.in/"
     },
     {
+      "API": "Danadresse",
+      "Description": "Danish addresses: autocomplete, lookup, reverse geocoding, cleansing (DAWA-compatible)",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Geocoding",
+      "Link": "https://api.danadresse.dk/docs"
+    },
+    {
       "API": "Ducks Unlimited",
       "Description": "API explorer that gives a query URL with a JSON response of locations and cities",
       "Auth": "No",
@@ -11361,6 +11874,15 @@
       "Link": "https://ipapi.co/api/#introduction"
     },
     {
+      "API": "IPDatum",
+      "Description": "IPv4/IPv6 geolocation, ASN, and VPN/proxy/Tor/cloud/anycast signals with confidence radius",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Geocoding",
+      "Link": "https://www.ipdatum.com/docs"
+    },
+    {
       "API": "IPGEO",
       "Description": "Unlimited free IP Address API with useful information",
       "Auth": "No",
@@ -11640,6 +12162,15 @@
       "Link": "https://www.parcelgps.com/en/developers"
     },
     {
+      "API": "ParseAddr",
+      "Description": "Split free-text postal addresses into structured fields",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Geocoding",
+      "Link": "https://parseaddr.com/docs"
+    },
+    {
       "API": "Pinball Map",
       "Description": "A crowdsourced map of public pinball machines",
       "Auth": "No",
@@ -11674,6 +12205,15 @@
       "Cors": "Yes",
       "Category": "Geocoding",
       "Link": "https://postalcodecheck.com/postal-code-api"
+    },
+    {
+      "API": "PostalCR",
+      "Description": "Costa Rica postal codes for every province, canton and district, plus towns and beaches",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Geocoding",
+      "Link": "https://postalcr.dev/en/api/"
     },
     {
       "API": "Postali",
@@ -11920,7 +12460,7 @@
     },
     {
       "API": "Zornade",
-      "Description": "Cadastral parcels, geocoding, OMI valuations, risk and demographics for Italy (85M parcels)",
+      "Description": "Cadastral parcels, geocoding, OMI valuations, risk and demographics for Italy (88M parcels)",
       "Auth": "`apiKey`",
       "HTTPS": true,
       "Cors": "Yes",
@@ -12396,6 +12936,15 @@
       "Link": "https://www.thegazette.co.uk/data"
     },
     {
+      "API": "Global law",
+      "Description": "Legislation of 200+ countries as a dated history: find by citation, read as of a date, search",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Government",
+      "Link": "https://lexifina.com/api/global-law"
+    },
+    {
       "API": "GovContractScout",
       "Description": "US state & local government contracts: search, details, NAICS lookup and AI match scoring",
       "Auth": "`apiKey`",
@@ -12538,6 +13087,15 @@
       "Cors": "Yes",
       "Category": "Government",
       "Link": "https://recht.nulegal.eu/developers"
+    },
+    {
+      "API": "Obrasgov",
+      "Description": "Data on federally funded public works in Brazil, including projects, contracts and progress",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Government",
+      "Link": "https://api-publica.obrasgov.gestao.gov.br/obras/docs"
     },
     {
       "API": "Open Government, ACT",
@@ -12988,6 +13546,15 @@
       "Cors": "Unknown",
       "Category": "Government",
       "Link": "https://openstates.org/api/"
+    },
+    {
+      "API": "Political Polls",
+      "Description": "Election vote-intention polls and averages by country, each poll with its release link",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Government",
+      "Link": "https://pushbuild.com/apis/political-polls.html"
     },
     {
       "API": "PourWire",
@@ -14070,6 +14637,15 @@
       "Link": "https://tryvibeworker.com/docs"
     },
     {
+      "API": "WARN Layoff Notices",
+      "Description": "US state WARN Act layoff and plant-closure notices: employer, location, date, workers affected",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Jobs",
+      "Link": "https://pushbuild.com/apis/warn-layoff-notices.html"
+    },
+    {
       "API": "WhatJobs",
       "Description": "Job search engine",
       "Auth": "`apiKey`",
@@ -14113,6 +14689,15 @@
       "Cors": "Unknown",
       "Category": "Jobs",
       "Link": "https://www.ziprecruiter.com/publishers"
+    },
+    {
+      "API": "AdapterSpot",
+      "Description": "Read power adapter labels from a photo: voltage, current, wattage, plug and polarity as JSON",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Machine Learning",
+      "Link": "https://adapterspot.com/en/api/"
     },
     {
       "API": "AI Economics Tools",
@@ -14340,6 +14925,15 @@
       "Link": "https://rapidapi.com/user/inferdo"
     },
     {
+      "API": "InferIndex",
+      "Description": "LLM API prices by provider with conditions, price history and cost estimates",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Machine Learning",
+      "Link": "https://inferindex.dev/en/api"
+    },
+    {
       "API": "Irisnet",
       "Description": "Realtime content moderation API that blocks or blurs unwanted images in real-time",
       "Auth": "`apiKey`",
@@ -14356,6 +14950,15 @@
       "Cors": "Yes",
       "Category": "Machine Learning",
       "Link": "https://jina.ai"
+    },
+    {
+      "API": "JustTranscribe",
+      "Description": "Timestamped transcripts with speaker labels from YouTube, TikTok links or audio and video files",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Machine Learning",
+      "Link": "https://justtranscribe.ai/developers"
     },
     {
       "API": "Keen IO",
@@ -14383,6 +14986,15 @@
       "Cors": "Yes",
       "Category": "Machine Learning",
       "Link": "https://laya.harshad.eu.org"
+    },
+    {
+      "API": "LLMTR",
+      "Description": "OpenAI-compatible gateway to many LLM providers, including some free models",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Unknown",
+      "Category": "Machine Learning",
+      "Link": "https://llmtr.com/docs/en/quickstart/"
     },
     {
       "API": "Machinetutors",
@@ -14455,6 +15067,15 @@
       "Cors": "Yes",
       "Category": "Machine Learning",
       "Link": "https://nothumansearch.ai/openapi.yaml"
+    },
+    {
+      "API": "nRouter",
+      "Description": "OpenAI-compatible LLM gateway with routing, per-key budgets and request audit records",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Unknown",
+      "Category": "Machine Learning",
+      "Link": "https://nrouter.ai/docs"
     },
     {
       "API": "onomeo",
@@ -14950,6 +15571,15 @@
       "Cors": "Unknown",
       "Category": "Music",
       "Link": "https://beta.developer.spotify.com/documentation/web-api/"
+    },
+    {
+      "API": "Static Radio",
+      "Description": "Live schedule and listener counts for nine radio stations of independent podcasts",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Music",
+      "Link": "https://staticradio.app/developers"
     },
     {
       "API": "StemConsole",
@@ -15456,6 +16086,15 @@
       "Link": "https://coworkingview.com/en/api"
     },
     {
+      "API": "cropauth",
+      "Description": "German and French plant protection product authorisations, with a dated daily change feed",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Open Data",
+      "Link": "https://cropauth-api.axolo6.workers.dev/"
+    },
+    {
       "API": "CuttingToolsAI",
       "Description": "Cross-brand carbide insert grade equivalents by ISO application class",
       "Auth": "No",
@@ -15510,6 +16149,15 @@
       "Link": "https://eosl.ai/api/"
     },
     {
+      "API": "Everyversion",
+      "Description": "Every version of popular Windows, macOS and Linux apps, with official download links and SHA-256",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Open Data",
+      "Link": "https://everyversion.net/api/"
+    },
+    {
       "API": "French Address Search",
       "Description": "Address search via the French Government",
       "Auth": "No",
@@ -15526,6 +16174,15 @@
       "Cors": "Unknown",
       "Category": "Open Data",
       "Link": "https://www.destatis.de/EN/Service/OpenData/api-webservice.html"
+    },
+    {
+      "API": "GPU Price Index",
+      "Description": "On-demand GPU cloud prices per GPU-hour from 21 providers, plus a weekly median index (CSV, JSON)",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Open Data",
+      "Link": "https://bestneoclouds.com/gpu-price-index/"
     },
     {
       "API": "hexplace",
@@ -16626,6 +17283,15 @@
       "Link": "https://screenshotlayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers"
     },
     {
+      "API": "AI GIF Maker",
+      "Description": "Turn text into animated GIFs with AI GIF Maker",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Photography",
+      "Link": "https://aigifmaker.readthedocs.io/en/latest/"
+    },
+    {
       "API": "CheetahO",
       "Description": "Photo optimization and resize",
       "Auth": "`apiKey`",
@@ -17047,6 +17713,15 @@
       "Cors": "Unknown",
       "Category": "Science & Math",
       "Link": "https://info.arxiv.org/help/api/user-manual.html"
+    },
+    {
+      "API": "Astroletra",
+      "Description": "Moon phase and sign, aspects, retrogrades and next lunation by time zone",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Science & Math",
+      "Link": "https://astroletra.com/datos/api/"
     },
     {
       "API": "Botlero",
@@ -17481,6 +18156,15 @@
       "Link": "https://api.spacex.land/graphql/"
     },
     {
+      "API": "Starport",
+      "Description": "Visible satellite passes, launch schedule with viewing spots, satellite coverage, GPS jamming",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Science & Math",
+      "Link": "https://starport.im/data/api"
+    },
+    {
       "API": "Sunrise and Sunset",
       "Description": "Sunset and sunrise times for a given latitude and longitude",
       "Auth": "No",
@@ -17551,6 +18235,15 @@
       "Cors": "No",
       "Category": "Science & Math",
       "Link": "https://waterservices.usgs.gov/"
+    },
+    {
+      "API": "VPS Scouter",
+      "Description": "Weekly VPS prices and specs from 34 providers in CSV and JSON, CC BY 4.0",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Science & Math",
+      "Link": "https://vpsscouter.com/data"
     },
     {
       "API": "World Bank",
@@ -17749,6 +18442,15 @@
       "Cors": "Unknown",
       "Category": "Security",
       "Link": "https://docs.emailrep.io/"
+    },
+    {
+      "API": "EPSS",
+      "Description": "Exploit Prediction Scoring System scores for CVEs, published daily by FIRST",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Security",
+      "Link": "https://api.first.org/epss/"
     },
     {
       "API": "Escape",
@@ -18246,6 +18948,15 @@
       "Link": "https://rapidapi.com/veselinveselinov06/api/cartscout-api"
     },
     {
+      "API": "CompsAPI",
+      "Description": "Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Shopping",
+      "Link": "https://compsapi.com/docs"
+    },
+    {
       "API": "DeepScout",
       "Description": "Scrape product data from any e-shop and match the same products across shops, without EAN",
       "Auth": "`apiKey`",
@@ -18298,6 +19009,15 @@
       "Cors": "Unknown",
       "Category": "Shopping",
       "Link": "https://www.etsy.com/developers/documentation/getting_started/api_basics"
+    },
+    {
+      "API": "EverBee Research",
+      "Description": "Etsy listing, shop and keyword analytics: estimated sales, revenue, search volume and competition",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Shopping",
+      "Link": "https://research-open-api.everbee.com/docs/swagger.html"
     },
     {
       "API": "Flipkart Marketplace",
@@ -18426,6 +19146,15 @@
       "Link": "https://docs.pangolinfo.com"
     },
     {
+      "API": "Prezzi in Vista",
+      "Description": "Offers in the weekly flyers of Italian supermarket and electronics chains, with the nearest store",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Shopping",
+      "Link": "https://www.prezzinvista.it/developers/"
+    },
+    {
       "API": "Product Page Extractor",
       "Description": "Product name, price, currency, stock and offers from store pages via JSON-LD and OpenGraph",
       "Auth": "`apiKey`",
@@ -18507,6 +19236,15 @@
       "Link": "https://developer.tokopedia.com/openapi/guide/#/"
     },
     {
+      "API": "uglyHD",
+      "Description": "Cost per TB of new, used and refurbished drives and per GB of server RAM, from eBay and retailers",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Shopping",
+      "Link": "https://uglyhd.com/api-docs"
+    },
+    {
       "API": "VantaSpec",
       "Description": "UK PC hardware prices, price history and specs across UK retailers",
       "Auth": "No",
@@ -18532,6 +19270,15 @@
       "Cors": "Yes",
       "Category": "Social",
       "Link": "https://github.com/4chan/4chan-API"
+    },
+    {
+      "API": "Ampost",
+      "Description": "Publish and schedule posts on 11 social networks from one API, with a free tier",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Social",
+      "Link": "https://ampost.io/docs"
     },
     {
       "API": "API Direct",
@@ -19362,6 +20109,15 @@
       "Link": "https://www.football-data.org"
     },
     {
+      "API": "GolfCourse",
+      "Description": "Data for 30,000+ golf courses: location, tee boxes, par, yardages, course rating and slope rating",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Sports & Fitness",
+      "Link": "https://api.golfcourseapi.com/docs/api/"
+    },
+    {
       "API": "HaterPicks",
       "Description": "Australian sports odds and player props from every major Australian bookmaker, free tier",
       "Auth": "`apiKey`",
@@ -19551,6 +20307,15 @@
       "Link": "https://parlay-api.com/docs"
     },
     {
+      "API": "PinnFeed",
+      "Description": "Real-time Pinnacle odds over REST and WebSocket, with no-vig prices, drops and closing lines",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Sports & Fitness",
+      "Link": "https://pinnfeed.io/docs"
+    },
+    {
       "API": "PinnWire",
       "Description": "Real-time Pinnacle odds for 13 sports — live and prematch over REST, WebSocket and SSE drop alerts",
       "Auth": "`apiKey`",
@@ -19648,6 +20413,15 @@
       "Cors": "Yes",
       "Category": "Sports & Fitness",
       "Link": "https://developers.decathlon.com/products/sport-vision"
+    },
+    {
+      "API": "Sports Jedi",
+      "Description": "Model picks, confidence scores, win probabilities and parlay scoring for NFL, NCAAF, NBA and MLB",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Sports & Fitness",
+      "Link": "https://api.sportsjedi.com/v1/docs"
     },
     {
       "API": "Sports Odds API (BetRivers, Unibet & 22 more books)",
@@ -20325,6 +21099,15 @@
       "Link": "https://cws.correios.com.br/ajuda"
     },
     {
+      "API": "lastscanned",
+      "Description": "Parcel and ocean-container tracking across 549 carriers with webhooks and a free tier",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "No",
+      "Category": "Tracking",
+      "Link": "https://docs.lastscanned.com"
+    },
+    {
       "API": "Mapbox",
       "Description": "Maps, directions, geocoding",
       "Auth": "`apiKey`",
@@ -20656,6 +21439,15 @@
       "Cors": "Yes",
       "Category": "Transportation",
       "Link": "https://flyitalyadsb.com/en/data/api/docs/"
+    },
+    {
+      "API": "GADUIN",
+      "Description": "Flight status, airport and rail station boards, ship traffic at 28 chokepoints, 667 port boards",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Unknown",
+      "Category": "Transportation",
+      "Link": "https://gaduin.com/docs/api"
     },
     {
       "API": "Grab",
@@ -21576,6 +22368,15 @@
       "Link": "https://carvector.io/docs"
     },
     {
+      "API": "Census EV",
+      "Description": "Electric and plug-in hybrid cars for sale in the US, with price, mileage, range and price history",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Vehicle",
+      "Link": "https://censusev.com/api/v1"
+    },
+    {
       "API": "FuelEconomy",
       "Description": "US EPA fuel economy data by year, make and model",
       "Auth": "No",
@@ -21637,6 +22438,15 @@
       "Cors": "Unknown",
       "Category": "Vehicle",
       "Link": "https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-nhtsa-vehicle-recalls"
+    },
+    {
+      "API": "Oil & Miles",
+      "Description": "US OBD-II code meanings, owner's-manual coolant specs, repair-cost ranges and warranty extensions",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Vehicle",
+      "Link": "https://oilandmiles.com/developers"
     },
     {
       "API": "ProblemsByVin",
@@ -21835,6 +22645,15 @@
       "Cors": "Unknown",
       "Category": "Video",
       "Link": "https://gameofthronesquotes.xyz/"
+    },
+    {
+      "API": "GenMagic",
+      "Description": "One key for 90+ image and video models (Veo, Kling, Seedance, FLUX) plus speech, OpenAI-compatible",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Video",
+      "Link": "https://genmagic.co/developers"
     },
     {
       "API": "Harry Potter Charactes",
@@ -22096,6 +22915,15 @@
       "Cors": "Unknown",
       "Category": "Video",
       "Link": "https://the-one-api.dev/"
+    },
+    {
+      "API": "The Subtitle Database",
+      "Description": "Subtitles for movies and TV episodes by IMDb or TMDB id",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Video",
+      "Link": "https://thesubtitledb.org/developer/api"
     },
     {
       "API": "The Vampire Diaries",
@@ -22573,6 +23401,15 @@
       "Cors": "Yes",
       "Category": "Weather",
       "Link": "https://terrace.javiermateo.dev/swagger-ui.html"
+    },
+    {
+      "API": "tides.watch",
+      "Description": "Worldwide tide times and heights from official and open sources",
+      "Auth": "`apiKey`",
+      "HTTPS": true,
+      "Cors": "Yes",
+      "Category": "Weather",
+      "Link": "https://tides.watch/api/"
     },
     {
       "API": "Tomorrow",
